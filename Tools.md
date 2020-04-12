@@ -1,3 +1,3 @@
 ### JWT.IO 
-allows you to decode, verify and generate JWT
+Allows you to decode, verify and generate JWT <br />
 [https://jwt.io/](https://jwt.io/)
